@@ -1,4 +1,4 @@
-# AGENTS.md — [Nombre de la herramienta]
+# AGENTS.md — Lee Conmigo
 
 <!--
 Instrucciones para el agente de IA. Reemplazá lo que está entre corchetes.
@@ -7,7 +7,7 @@ Mantenelo corto: instrucciones, no explicaciones. Nunca pongas claves ni datos p
 -->
 
 ## Qué es este proyecto
-[Una o dos frases. Ej.: CRM simple para una agencia: junta los contactos del formulario web en una planilla, los clasifica con IA y sugiere el próximo paso.]
+Plataforma web que conecta clubes de lectura con lectores de Buenos Aires. Tiene perfiles de club, un calendario público de eventos con filtros y una agenda personal. Hay tres roles: lector, club y moderadora general.
 
 Quien te pide cambios no programa: explicá cada paso en lenguaje simple y en español.
 
@@ -20,12 +20,13 @@ Si `PRD.md` está vacío o incompleto, no construyas nada: ayudame a completarlo
 Si algo de lo que te pido contradice estos documentos, avisame antes de hacerlo.
 
 ## Stack
-- Interfaz: [Ej.: Lovable]
-- Automatización: [Ej.: n8n, corriendo en Docker en localhost:5678]
-- IA: [Ej.: API de Claude]
-- Datos: [Ej.: Google Sheets]
-- Publicación: [Ej.: publicación de Lovable]
+- Interfaz: Lovable, a partir del diseño de Figma "Bookclub-Arg"
+- Automatización: ninguna en el MVP
+- IA: ninguna en el MVP
+- Datos: Supabase (cuentas, roles y permisos)
+- Publicación: publicación de Lovable, con subdominio gratuito
 
+Costo objetivo $0: si algo requiere pagar, avisame antes de usarlo.
 No agregues herramientas, librerías ni servicios nuevos sin preguntarme.
 
 ## Estructura del proyecto
@@ -57,9 +58,15 @@ No agregues herramientas, librerías ni servicios nuevos sin preguntarme.
 - Pedime confirmación antes de borrar archivos, datos o flujos.
 
 ## Qué no hacer
-- [Copiá acá lo que el brief deja fuera de alcance. Ej.: no enviar mails automáticamente; siempre los revisa una persona.]
-- [Ej.: no cambiar la estructura de la planilla sin avisar: hay columnas que usa el flujo.]
+- No cobrar ni procesar pagos: la plataforma solo informa el costo que declara cada club.
+- No hacer chat, app móvil nativa, recomendaciones personalizadas, reseñas de libros ni mails automáticos.
+- No pedir aprobación previa para publicar eventos: se publican directo y la moderadora revisa después.
+- No cambiar permisos ni estructura de tablas en Supabase sin avisarme: cada rol tiene que ver solo lo que le corresponde.
+- No conectar la API de Google Calendar hasta que llegue F10. Antes, solo el botón "Agregar a Google Calendar" (F9).
+- No usar datos reales de lectores en pruebas.
 
 ## Comandos y accesos útiles
-- Abrir n8n: http://localhost:5678
-- [Ej.: dónde está la planilla, cómo exportar un flujo, cómo publicar]
+- Diseño: https://www.figma.com/design/iVNJfWuUOUOmo80crgBkY5/Bookclub-Arg
+- Repositorio: https://github.com/fcodasanchez/leeConmigo
+- Lovable: [PENDIENTE: link del proyecto, todavía no existe]
+- Supabase: [PENDIENTE: link del proyecto, todavía no existe]
