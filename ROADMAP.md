@@ -9,14 +9,17 @@ Reglas:
 - Las ideas nuevas entran en "Más adelante", no se construyen en el momento.
 -->
 
-Última actualización: 2026-12-02
+Última actualización: 2026-12-02 (cambio de Lovable a código propio y Netlify)
 
 ## Ahora
-- [ ] Maqueta de la pantalla principal (calendario con filtros por fecha, ubicación, modalidad, género y autor), con datos de ejemplo. Partir del diseño de Figma "Bookclub-Arg" e incluir los estados vacío, cargando, con resultados y con error.
-- [ ] F4 (base) — Cuentas y roles en Supabase: lector, club y moderadora general, con permisos por rol probados.
-- [ ] F1 — Perfil del club: crearlo y publicarlo con nombre, descripción, géneros, modalidad y ubicación.
+- [ ] Completar en Figma ("Bookclub-Arg") las pantallas que faltan: filtros (fecha, ubicación, modalidad, género y autor), detalle de evento, perfil de club, panel del club, panel de moderación, ingreso y registro, y los estados vacío, cargando y error.
+- [ ] Crear el proyecto de Supabase en la cuenta de la autora y guardar sus claves en `.env` (nunca en GitHub).
+- [ ] Conectar Netlify con el repositorio de GitHub y cargar las variables de entorno.
 
 ## Después
+- [ ] Base de la app (React con Vite) con la pantalla principal y datos de ejemplo, publicada en Netlify.
+- [ ] F4 (base) — Cuentas y roles en Supabase: lector, club y moderadora general, con permisos por rol probados.
+- [ ] F1 — Perfil del club: crearlo y publicarlo con nombre, descripción, géneros, modalidad y ubicación.
 - [ ] F2 — Eventos del club: primero evento único con costo (gratis, pago o mixto, más texto libre); después repetición con la frecuencia que elija cada club.
 - [ ] F3 — Calendario público conectado a los eventos reales, con todos los filtros.
 - [ ] F4 — Seguir y dejar de seguir clubes.
@@ -36,8 +39,8 @@ Reglas:
 - [ ] Paso con IA (por ejemplo, sugerir clubes afines), con límite de gasto.
 
 ## Mantenimiento
-- [ ] Una vez por mes, revisar el consumo de los planes gratuitos de Lovable y Supabase.
-- [ ] Verificar los límites vigentes de los planes gratuitos (Lovable, Supabase y Google Calendar) antes de empezar a construir.
+- [ ] Una vez por mes, revisar el consumo de los planes gratuitos de Netlify y Supabase.
+- [ ] Verificar los límites vigentes de los planes gratuitos (Netlify, Supabase y Google Calendar) antes de empezar a construir.
 - [ ] Antes de abrir al público, probar que cada rol ve solo los datos que le corresponden.
 - [ ] Borrar los datos de prueba antes del lanzamiento.
 

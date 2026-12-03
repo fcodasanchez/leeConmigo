@@ -7,7 +7,7 @@
 | Nombre de la herramienta | Lee Conmigo |
 | Autor/a | Florencia Coda Sánchez, cofundadora de ¿Vale la pena leer...? (club de lectura y podcast literario) |
 | Fecha | 2026-12-02 |
-| Versión del documento | 0.3 |
+| Versión del documento | 0.4 |
 | Resumen en una frase | Una plataforma que conecta clubes de lectura con lectores: perfiles de club, un calendario público de eventos con filtros y una agenda personal. |
 
 **Qué es.** Lee Conmigo permite que los clubes creen su perfil, publiquen eventos y gestionen inscripciones. Los lectores crean una cuenta, descubren clubes, siguen a sus favoritos y se inscriben en actividades. Su objetivo es visibilizar tanto a los clubes populares como a los pequeños o especializados, y facilitar el encuentro con propuestas poco convencionales o autores menos conocidos.
@@ -140,14 +140,14 @@ Sin IA en el MVP: la idea no la necesita. Si más adelante se suma (por ejemplo,
 
 | Parte | Qué resuelve | Herramienta elegida | Notas |
 | --- | --- | --- | --- |
-| Interfaz | Lo que ven y usan lectores, clubes y moderadora | Lovable | Maqueta primero; después las funciones del MVP. |
+| Interfaz | Lo que ven y usan lectores, clubes y moderadora | Diseño en Figma ("Bookclub-Arg") y código en este repositorio, escrito con Claude (React con Vite) | Primero se completa el diseño en Figma; después se construye de a una función por vez. |
 | Automatización | Pasos que corren solos | Ninguna en el MVP | Los mails de confirmación quedan para después. |
 | IA | Leer, clasificar, escribir | Ninguna en el MVP | |
-| Datos | Dónde se guarda la información | Supabase | Cuentas, roles y permisos. |
-| Publicación | Dónde vive y cómo se comparte | Publicación de Lovable | Subdominio gratuito de Lovable; el dominio propio queda para más adelante. |
+| Datos | Dónde se guarda la información | Supabase, creado directamente en la cuenta de la autora | Cuentas, roles y permisos. La app se conecta con las claves del proyecto, guardadas en `.env` y en las variables de entorno de Netlify. |
+| Publicación | Dónde vive y cómo se comparte | Netlify, publicando desde el repositorio de GitHub | Subdominio gratuito de Netlify; el dominio propio queda para más adelante. |
 | Calendario externo | Llevar eventos a Google Calendar | Primero un botón "Agregar a Google Calendar" (F9); la API completa después (F10) | El botón es un enlace y no requiere credenciales. La API sí requiere configurar un proyecto de Google y credenciales. |
 
-**Costo objetivo: $0 por ahora.** Se trabaja con los planes gratuitos de cada herramienta. Tienen límites y pueden cambiar. [PENDIENTE: verificar los límites vigentes de Lovable, Supabase y la API de Google Calendar antes de construir.]
+**Costo objetivo: $0 por ahora.** Se trabaja con los planes gratuitos de cada herramienta. Tienen límites y pueden cambiar. [PENDIENTE: verificar los límites vigentes de Netlify, Supabase y la API de Google Calendar antes de construir.]
 
 ## 11. Riesgos y supuestos
 
@@ -158,13 +158,14 @@ Sin IA en el MVP: la idea no la necesita. Si más adelante se suma (por ejemplo,
 | Eventos falsos o desactualizados. | Lectores que van a un encuentro que no existe. | Los eventos se publican directo, sin aprobación previa. La moderadora general revisa después y puede editar o dar de baja eventos y clubes. Si el volumen crece, se reevalúa. |
 | Costos mal informados. | Lectores que se sorprenden con un cobro inesperado. | Campo de costo obligatorio en cada evento (gratis, pago o mixto) más un texto libre. La plataforma aclara que el costo lo declara cada club. |
 | Se agotan los límites de los planes gratuitos. | La plataforma se frena o hay que pasar a un plan pago. | Revisar el consumo una vez por mes. |
-| Se filtran las claves del proyecto. | Alguien accede a la base de datos. | Las claves viven en `.env`, nunca en el código ni en GitHub. |
+| Se filtran las claves del proyecto. | Alguien accede a la base de datos. | Las claves viven en `.env` y en las variables de entorno de Netlify, nunca en el código ni en GitHub (el repositorio es público). |
+| El código lo escribe Claude y la autora no programa. | Un error pasa inadvertido o los cambios se vuelven difíciles de revisar. | Un cambio por vez, con un plan previo y una prueba en la vista previa de Netlify antes de dar cada función por terminada. |
 
 ## 12. Roadmap inicial
 
 | Ahora (MVP) | Después | Más adelante |
 | --- | --- | --- |
-| Maqueta de la pantalla principal; cuentas y roles; perfil del club | Eventos, calendario con filtros, inscripciones, moderación | Agenda personal, descubrimiento de clubes chicos, mails de confirmación, ampliar a todo el país |
+| Diseño de las pantallas que faltan en Figma; proyecto de Supabase; conexión de Netlify con el repositorio | Base de la app con datos de ejemplo, cuentas y roles, perfil del club, eventos, calendario con filtros, inscripciones, moderación | Agenda personal, descubrimiento de clubes chicos, mails de confirmación, ampliar a todo el país |
 
 El detalle está en `ROADMAP.md`.
 
@@ -178,4 +179,4 @@ El detalle está en `ROADMAP.md`.
 - [ ] [PENDIENTE] Tipografía del diseño de Figma.
 - [ ] [PENDIENTE] Regla de superposición y compatibilidad entre eventos (F11).
 - [ ] [PENDIENTE] En el diseño, "Libre" aparece junto a "Con inscripción": confirmar que se refiere al acceso (sin inscripción previa) y no al costo.
-- [ ] [PENDIENTE] Verificar límites vigentes de los planes gratuitos de Lovable, Supabase y Google Calendar.
+- [ ] [PENDIENTE] Verificar límites vigentes de los planes gratuitos de Netlify, Supabase y Google Calendar.

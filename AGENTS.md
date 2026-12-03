@@ -20,11 +20,11 @@ Si `PRD.md` está vacío o incompleto, no construyas nada: ayudame a completarlo
 Si algo de lo que te pido contradice estos documentos, avisame antes de hacerlo.
 
 ## Stack
-- Interfaz: Lovable, a partir del diseño de Figma "Bookclub-Arg"
+- Interfaz: diseño en Figma "Bookclub-Arg" y código en este repositorio (React con Vite), escrito por vos a partir del diseño
 - Automatización: ninguna en el MVP
 - IA: ninguna en el MVP
-- Datos: Supabase (cuentas, roles y permisos)
-- Publicación: publicación de Lovable, con subdominio gratuito
+- Datos: Supabase, creado en la cuenta de la autora (cuentas, roles y permisos)
+- Publicación: Netlify, publicando desde el repositorio de GitHub, con subdominio gratuito
 
 Costo objetivo $0: si algo requiere pagar, avisame antes de usarlo.
 No agregues herramientas, librerías ni servicios nuevos sin preguntarme.
@@ -68,5 +68,5 @@ No agregues herramientas, librerías ni servicios nuevos sin preguntarme.
 ## Comandos y accesos útiles
 - Diseño: https://www.figma.com/design/iVNJfWuUOUOmo80crgBkY5/Bookclub-Arg
 - Repositorio: https://github.com/fcodasanchez/leeConmigo
-- Lovable: [PENDIENTE: link del proyecto, todavía no existe]
+- Netlify: [PENDIENTE: link del sitio, todavía no existe]
 - Supabase: [PENDIENTE: link del proyecto, todavía no existe]
