@@ -12,11 +12,11 @@ Mantenelo corto: instrucciones, no explicaciones. Nunca pongas claves ni datos p
 Quien te pide cambios no programa: explicá cada paso en lenguaje simple y en español.
 
 ## Antes de empezar cada sesión
-1. Leé `docs/brief.md` (qué hace la herramienta y para quién).
+1. Leé `PRD.md` (qué hace la herramienta y para quién).
 2. Leé `ROADMAP.md` (qué se está haciendo ahora).
 3. Leé las últimas entradas de `changelog.md`.
 
-Si `docs/brief.md` está vacío o incompleto, no construyas nada: ayudame a completarlo primero.
+Si `PRD.md` está vacío o incompleto, no construyas nada: ayudame a completarlo primero.
 Si algo de lo que te pido contradice estos documentos, avisame antes de hacerlo.
 
 ## Stack
@@ -29,7 +29,8 @@ Si algo de lo que te pido contradice estos documentos, avisame antes de hacerlo.
 No agregues herramientas, librerías ni servicios nuevos sin preguntarme.
 
 ## Estructura del proyecto
-- `docs/` — brief, interfaz, fuentes de datos y prompts
+- `PRD.md` — qué problema resolvemos, para quién y qué tiene que hacer la herramienta
+- `docs/` — interfaz, fuentes de datos y prompts
 - `prompts/` — prompts recomendados para trabajar con IA
 - `workflows/` — flujos de n8n exportados en JSON
 - `ejercicios/` — prácticas del taller
@@ -44,7 +45,7 @@ No agregues herramientas, librerías ni servicios nuevos sin preguntarme.
 - Si surge una idea fuera de lo que estamos haciendo, anotala en `ROADMAP.md` en "Más adelante" y no la implementes.
 
 ## Cómo probar
-- Una función está terminada cuando cumple su criterio de aceptación de `docs/brief.md`.
+- Una función está terminada cuando cumple su criterio de aceptación de `PRD.md`.
 - Probá con datos de ejemplo antes de usar datos reales.
 - Mostrame la evidencia (lo que se ve en pantalla, la fila creada, la respuesta del flujo), no solo "listo".
 
